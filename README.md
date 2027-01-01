@@ -225,28 +225,28 @@ Here is a visual walk-through of the student mobile application:
 
 ### 🔐 1. Login Screen
 *The dark-themed student login screen featuring the SmartFinder logo.*
-![Mobile Login Screen](screenshots/screenshot-login.jfif)
+<img src="screenshots/screenshot-login.jfif" alt="Mobile Login Screen" width="250">
 
 ### 📝 2. Student Registration Screen
 *The registration form for students to sign up with their details.*
-![Mobile Registration Screen](screenshots/screenshot-register.jfif)
+<img src="screenshots/screenshot-register.jfif" alt="Mobile Registration Screen" width="250">
 
 ### 🏠 3. Home Feed
 *The home feed showing real-time lost and found item reports with photos.*
-![Mobile Home Feed](screenshots/screenshot-home.jfif)
+<img src="screenshots/screenshot-home.jfif" alt="Mobile Home Feed" width="250">
 
 ### ➕ 4. Report Item Form
 *The intuitive report item screen including AI-powered category prediction.*
-![Mobile Report Item Form](screenshots/screenshot-report.jfif)
+<img src="screenshots/screenshot-report.jfif" alt="Mobile Report Item Form" width="250">
 
 ### 📁 5. My Posts
 *Viewing and tracking all the items that the student has personally reported.*
-![Mobile My Posts](screenshots/screenshot-myposts.jfif)
+<img src="screenshots/screenshot-myposts.jfif" alt="Mobile My Posts" width="250">
 
 ### 🔔 6. Notifications Feed
 *The list of notifications for claim approvals, replies, and status updates.*
-![Mobile Notifications Feed](screenshots/screenshot-notifications.jfif)
+<img src="screenshots/screenshot-notifications.jfif" alt="Mobile Notifications Feed" width="250">
 
 ### 👤 7. Student Profile Screen
 *The student profile view showing account information and the sign-out option.*
-![Mobile Student Profile Screen](screenshots/screenshot-profile.jfif)
+<img src="screenshots/screenshot-profile.jfif" alt="Mobile Student Profile Screen" width="250">
